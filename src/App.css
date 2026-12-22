@@ -1,0 +1,18 @@
+.container{
+  background-color: rgba(186, 181, 181, 0.936);
+  width: 100vw;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.firstBox{
+    width:700px;
+    height:440px;
+    background-color: white;
+    margin: 30px;
+    border-radius: 20px;
+}
